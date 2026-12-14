@@ -88,6 +88,16 @@ python -c "from src import posters; posters.download(posters.backfill())"
 按 `相似度 × 口碑(均分/4.5)` 加权排序，排除已收藏与均分 < 3.5 的片子。
 隐向量就是标签页用的那份 int16 `emb.json`，**没有额外模型**。
 
+## 在线访问（无需本机）
+
+| 入口 | 地址 |
+|---|---|
+| 用户版 | https://wch1625421105-blip.github.io/movielens-recommender/app/ |
+| 汇报版 | https://wch1625421105-blip.github.io/movielens-recommender/ |
+
+托管在 GitHub Pages（`deploy/` 目录 = 站点根，含 `.nojekyll`），手机与电脑都可直接打开，
+不需要本机开机，也没有临时地址过期的问题。
+
 ## 对外分享（所有设备可访问）
 
 ```bash
