@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看电影 · 发现你下一部想看的电影</title>
+<meta name="description" content="搜索 9,742 部电影，收藏喜欢的片子，按你的口味获得推荐。">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f2b544'/%3E%3Cpath d='M12 9v14l10-7z' fill='%23151a21'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="回到首页">
+    <span class="brand-mark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 7h18v12H3z"/><path d="M7 3v4M12 3v4M17 3v4"/>
+      </svg>
+    </span>
+    <span class="brand-name">看电影</span>
+  </a>
+
+  <button class="cat-btn" id="cat-toggle" aria-expanded="false" aria-controls="cat-panel">
+    分类<span class="cat-cur" id="cat-cur"></span>
+    <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+         stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+
+  <div class="search" id="search-box">
+    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+           placeholder="搜索电影名，中文或英文都行">
+    <button class="search-clear" id="q-clear" hidden aria-label="清空">×</button>
+    <kbd class="kbd">/</kbd>
+  </div>
+
+  <nav class="topnav">
+    <a href="#/" data-nav="home">发现</a>
+    <a href="#/top" data-nav="top">榜单</a>
+    <a href="#/favorites" data-nav="favorites">
+      收藏夹
+      <span class="count" id="fav-count" hidden>0</span>
+    </a>
+  </nav>
+
+  <div class="cat-panel" id="cat-panel" hidden></div>
+</header>
+
+<main id="view">
+  <div class="boot">
+    <div class="boot-bar"><i></i></div>
+    <p>正在整理 9,742 部电影…</p>
+  </div>
+</main>
+
+<div id="modal-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
